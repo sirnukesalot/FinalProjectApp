@@ -1,0 +1,18 @@
+//
+//  ViewController.swift
+//  NavigationApp
+//
+//  Created by mad on 30.11.2025.
+//
+
+import UIKit
+
+class ViewController: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+    }
+
+
+}
+
